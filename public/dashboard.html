@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | MJ LIFESTYLE EVENTSHUB</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <strong>MJ LIFESTYLE EVENTSHUB</strong>
+    <nav>
+      <a href="index.html">Events</a>
+      <a href="#" id="logout">Logout</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2 id="heading"></h2>
+    <p id="status"></p>
+
+    <!-- ATTENDEE -->
+    <div id="attendeeView" style="display:none;">
+      <div class="grid" id="tickets"></div>
+    </div>
+
+    <!-- ORGANISER -->
+    <div id="organiserView" style="display:none;">
+      <div class="card" style="margin-bottom:16px;">
+        <h3>Check in a ticket</h3>
+        <input type="text" id="codeInput" placeholder="Enter ticket code">
+        <button id="verifyBtn">Verify ticket</button>
+        <p id="verifyMsg"></p>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3>Create an event</h3>
+        <input type="text" id="evTitle" placeholder="Title">
+        <input type="text" id="evDesc" placeholder="Description">
+        <input type="datetime-local" id="evDate">
+        <input type="text" id="evVenue" placeholder="Venue">
+        <div id="typeRows"></div>
+        <button type="button" id="addType">Add ticket type</button>
+        <button type="button" id="createBtn">Publish event</button>
+        <p id="createMsg"></p>
+      </div>
+
+      <h3>My events</h3>
+      <div class="grid" id="myEvents"></div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
